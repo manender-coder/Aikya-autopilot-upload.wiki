@@ -17,3 +17,10 @@ Ensures perpetual deployment and caption alignment without manual triggers.
 ```yaml
 - name: Run Captions + Autonorms
   run: bash scripts/captions_autonorm.sh
+#!/bin/bash
+echo "♾️ Running Captions + Autonorms..."
+# Auto captioning
+python3 scripts/auto_caption.py
+# Autonormalization
+python3 scripts/auto_norm.py
+echo "♾️ Captions & Autonorms complete!"
